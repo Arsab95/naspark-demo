@@ -1523,3 +1523,52 @@ input,select,textarea{border-radius:14px}
 }
 .carte-autre .btn{font-size:.86rem;padding-inline:16px;white-space:nowrap;gap:8px}
 @media(max-width:560px){.pied__volet summary{padding:0 8px;gap:4px}.pied__volet summary h3{font-size:.58rem!important;letter-spacing:.02em;margin:0}.pied__fleche{width:12px;height:12px;flex:none}}
+
+/* =====================================================================
+   RONDE 8 : barre flottante arrondie, toujours au-dessus (carte comprise),
+   héros qui laisse la place à la barre, menu mobile complet en carte arrondie
+   ===================================================================== */
+:root{--nav-marge:10px}
+.nav{z-index:1200;border-radius:20px;margin:var(--nav-marge) max(12px,2vw) 0;top:var(--nav-marge)}
+.page-accueil .nav{left:max(12px,2vw);right:max(12px,2vw);top:var(--nav-marge);margin:0}
+.nav,.nav.is-solide,.nav.is-ouvert{background:rgba(18,20,23,.82);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 0 0 1px rgba(255,255,255,.08),0 14px 34px -14px rgba(0,0,0,.6)}
+.nav.is-compact{transform:translate3d(0,-4px,0)}
+.nav.is-compact .wrap{transform:none}
+.nav .wrap{width:auto;padding-inline:clamp(14px,2vw,26px)}
+.carte-boite.is-plein{z-index:1300}
+.lightbox{z-index:1400}
+/* le héros commence sous la barre, rien n'est caché derrière */
+.hero__contenu{padding-top:calc(var(--nav-h) + var(--nav-marge) + 28px)}
+@media(max-width:700px){
+ .hero{align-items:flex-start}
+ .hero__contenu{padding-top:calc(var(--nav-h) + var(--nav-marge) + 26px);padding-bottom:28px}
+ .hero h1{font-size:clamp(2.5rem,11.5vw,3.4rem)}
+ .hero__sous{font-size:1.02rem;margin-bottom:20px}
+ .hero__btns{gap:10px}
+ .hero__btns .btn{min-height:50px}
+}
+@media(max-width:700px) and (max-height:760px){.hero__points{display:none}}
+
+/* menu mobile : une carte arrondie qui descend sous la barre et montre tout d'un coup */
+@media(max-width:1080px){
+ .nav__menu{position:absolute;top:calc(100% + 8px);left:0;right:0;bottom:auto;
+  max-height:calc(100dvh - var(--nav-h) - var(--nav-marge) - 24px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;
+  padding:8px 10px 12px;background:rgba(18,20,23,.97);border:1px solid rgba(255,255,255,.08);border-radius:20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);
+  transform:translateY(-10px) scale(.98);transform-origin:top center;opacity:0;visibility:hidden;transition:opacity .28s ease,transform .35s var(--ease-out),visibility .28s}
+ .nav__menu::-webkit-scrollbar{display:none}
+ .nav.is-ouvert .nav__menu{transform:none;opacity:1;visibility:visible}
+ .nav__menu>li>a,.nav__menu>li>button{min-height:54px;font:600 1.1rem/1 var(--corps);text-transform:none;padding:0 12px;border-radius:14px;border-bottom:0}
+ .nav__menu>li+li{border-top:1px solid rgba(255,255,255,.07)}
+ .nav__menu [aria-current=page]{box-shadow:none;padding-left:12px;color:var(--jaune);background:rgba(248,208,0,.06)}
+ .deroulant a{min-height:44px;font-size:.95rem;border-radius:12px}
+ .nav__menu .menu-cta{padding:12px 2px 2px;border-top:0!important}
+ .nav__menu .menu-cta .btn{width:100%;min-height:50px}
+}
+.nav__outils{margin-left:auto}
+.nav__menu>li.menu-cta>a.btn{background:var(--jaune);color:#111;border:2px solid var(--jaune);justify-content:center;border-radius:999px;font-weight:700;min-height:52px}
+@media(max-width:1080px){.nav__menu{background:#15171b;box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 0 0 100vmax rgba(8,9,11,.6)}}
+@media(max-width:1080px){
+ .nav__menu{box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+ body:has(.nav.is-ouvert)::before{content:"";position:fixed;inset:0;z-index:1150;background:rgba(8,9,11,.6);animation:voile .3s ease both}
+}
+@keyframes voile{from{opacity:0}}
