@@ -459,3 +459,21 @@
   });
   try { const y = sessionStorage.getItem('naspark-y'); if (y) { sessionStorage.removeItem('naspark-y'); requestAnimationFrame(() => scrollTo(0, +y)); } } catch (err) {}
 })();
+
+/* Barre : boutons téléphone / courriel qui ouvrent une petite bulle */
+(() => {
+  const boutons = [...document.querySelectorAll('.joindre__btn')];
+  if (!boutons.length) return;
+  const fermer = (sauf) => boutons.forEach(b => { if (b === sauf) return; b.setAttribute('aria-expanded', 'false'); document.getElementById(b.getAttribute('aria-controls')).hidden = true; });
+  boutons.forEach(b => b.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const bulle = document.getElementById(b.getAttribute('aria-controls'));
+    const ouvrir = bulle.hidden;
+    fermer(b);
+    bulle.hidden = !ouvrir; b.setAttribute('aria-expanded', String(ouvrir));
+    if (ouvrir) { const nav = document.getElementById('nav'); if (nav && nav.classList.contains('is-ouvert')) document.querySelector('.nav__burger')?.click(); }
+  }));
+  document.addEventListener('click', (e) => { if (!e.target.closest('.joindre')) fermer(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fermer(); });
+  document.querySelector('.nav__burger')?.addEventListener('click', () => fermer());
+})();
