@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Drain de stationnement vu du dessus (illustration provisoire)">
+<defs>
+<radialGradient id="eau" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1FA3D9" stop-opacity=".55"/><stop offset=".6" stop-color="#1FA3D9" stop-opacity=".15"/><stop offset="1" stop-color="#1FA3D9" stop-opacity="0"/></radialGradient>
+<linearGradient id="sol" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3e43"/><stop offset="1" stop-color="#25282c"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9aa1a8"/><stop offset=".5" stop-color="#5d636a"/><stop offset="1" stop-color="#3b4045"/></linearGradient>
+<pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".6" fill="#fff" opacity=".05"/><circle cx="4" cy="5" r=".5" fill="#000" opacity=".2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sol)"/><rect width="800" height="600" fill="url(#grain)"/>
+<path d="M0 520 L800 470" stroke="#F8D000" stroke-width="14" opacity=".85"/>
+<path d="M140 0 L170 600" stroke="#F8D000" stroke-width="10" opacity=".55"/>
+<ellipse cx="420" cy="290" rx="300" ry="220" fill="url(#eau)"/>
+<g fill="none" stroke="#7fd3f2" stroke-opacity=".35" stroke-width="2"><ellipse cx="420" cy="290" rx="150" ry="150"/><ellipse cx="420" cy="290" rx="200" ry="190"/><ellipse cx="420" cy="290" rx="250" ry="228"/></g>
+<circle cx="420" cy="290" r="112" fill="#1b1d20"/><circle cx="420" cy="290" r="104" fill="url(#metal)"/>
+<g stroke="#15171a" stroke-width="12" stroke-linecap="round"><path d="M352 240h136M336 270h168M332 300h176M338 330h164M358 358h124"/></g>
+<circle cx="420" cy="290" r="104" fill="none" stroke="#c8ced4" stroke-opacity=".5" stroke-width="3"/>
+<g fill="#fff" opacity=".7"><circle cx="560" cy="200" r="4"/><circle cx="300" cy="400" r="3"/><circle cx="600" cy="360" r="2.5"/><circle cx="270" cy="210" r="3.5"/></g>
+<text x="760" y="70" text-anchor="end" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="72" fill="#F8D000" opacity=".9">D-01</text>
+</svg>

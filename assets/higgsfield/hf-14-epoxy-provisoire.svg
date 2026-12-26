@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sol en époxy brillant avec marquages (illustration provisoire)">
+<defs>
+<linearGradient id="ep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5560"/><stop offset="1" stop-color="#2b3138"/></linearGradient>
+<linearGradient id="reflet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="lum" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#ep)"/>
+<g fill="url(#lum)"><ellipse cx="200" cy="110" rx="120" ry="18"/><ellipse cx="560" cy="110" rx="120" ry="18"/><ellipse cx="200" cy="300" rx="150" ry="22"/><ellipse cx="560" cy="300" rx="150" ry="22"/><ellipse cx="200" cy="500" rx="180" ry="26"/><ellipse cx="560" cy="500" rx="180" ry="26"/></g>
+<rect x="0" y="0" width="800" height="600" fill="url(#reflet)" transform="skewX(-30) translate(160 0)" opacity=".35"/>
+<g stroke="#F8D000" stroke-width="10"><path d="M100 0v600M300 0v600M500 0v600M700 0v600"/></g>
+<rect x="320" y="210" width="160" height="180" fill="#1FA3D9" opacity=".85"/>
+<g fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"><circle cx="390" cy="262" r="16"/><path d="M390 280v50h40l14 34M372 312a44 44 0 1 0 58 50"/></g>
+<g fill="#111" opacity=".85"><path d="M0 560h800v40H0z"/></g>
+<g fill="#F8D000"><path d="M0 560l40 0-40 40zM60 560h40l-40 40h-40zM140 560h40l-40 40h-40zM220 560h40l-40 40h-40zM300 560h40l-40 40h-40zM380 560h40l-40 40h-40zM460 560h40l-40 40h-40zM540 560h40l-40 40h-40zM620 560h40l-40 40h-40zM700 560h40l-40 40h-40zM780 560h20v20l-20 20h-40z"/></g>
+</svg>

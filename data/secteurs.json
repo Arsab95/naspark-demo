@@ -1,0 +1,308 @@
+{
+ "_lisezmoi": "Modifiez ce fichier pour mettre à jour la carte. statut : 'realise' (déjà réalisé) ou 'desservi' (secteur desservi). service : identifiant d'une page de services (ex. 'nettoyage-parkings') ou null. photo : nom d'un fichier de assets/img/naspark/ ou null. a_confirmer : passez à false quand NASPARK a validé l'entrée. Les contours des villes viennent de data/secteurs-contours.geojson (OpenStreetMap). TOUTES les entrées actuelles sont des EXEMPLES À CONFIRMER.",
+ "depart": {
+  "nom": "Centre de Montréal",
+  "lat": 45.5019,
+  "lng": -73.5674,
+  "a_confirmer": true
+ },
+ "secteurs": [
+  {
+   "nom": "Ville-Marie (exemple)",
+   "ville": "Montréal",
+   "region": "Île de Montréal",
+   "lat": 45.5017,
+   "lng": -73.5673,
+   "statut": "realise",
+   "service": "nettoyage-parkings",
+   "photo": "project3.webp",
+   "a_confirmer": true
+  },
+  {
+   "nom": "Saint-Laurent (exemple)",
+   "ville": "Montréal",
+   "region": "Île de Montréal",
+   "lat": 45.5076,
+   "lng": -73.693,
+   "statut": "realise",
+   "service": "tracage-lignes",
+   "photo": "project1.webp",
+   "a_confirmer": true
+  },
+  {
+   "nom": "Laval, Chomedey (exemple)",
+   "ville": "Laval",
+   "region": "Laval",
+   "lat": 45.539,
+   "lng": -73.745,
+   "statut": "realise",
+   "service": "nettoyage-tuyaux-plafond",
+   "photo": "project10.webp",
+   "a_confirmer": true
+  },
+  {
+   "nom": "Brossard, Quartier DIX30 (exemple)",
+   "ville": "Brossard",
+   "region": "Rive-Sud",
+   "lat": 45.444,
+   "lng": -73.437,
+   "statut": "realise",
+   "service": "affichage-signaletique",
+   "photo": "aff3.webp",
+   "a_confirmer": true
+  },
+  {
+   "nom": "Montréal",
+   "ville": "Montréal",
+   "region": "Île de Montréal",
+   "lat": 45.548,
+   "lng": -73.615,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Laval",
+   "ville": "Laval",
+   "region": "Laval",
+   "lat": 45.598,
+   "lng": -73.745,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Longueuil",
+   "ville": "Longueuil",
+   "region": "Rive-Sud",
+   "lat": 45.5219,
+   "lng": -73.4645,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Brossard",
+   "ville": "Brossard",
+   "region": "Rive-Sud",
+   "lat": 45.4555,
+   "lng": -73.4679,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Saint-Lambert",
+   "ville": "Saint-Lambert",
+   "region": "Rive-Sud",
+   "lat": 45.5016,
+   "lng": -73.5103,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Boucherville",
+   "ville": "Boucherville",
+   "region": "Rive-Sud",
+   "lat": 45.605,
+   "lng": -73.4526,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "La Prairie",
+   "ville": "La Prairie",
+   "region": "Rive-Sud",
+   "lat": 45.4175,
+   "lng": -73.4891,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Candiac",
+   "ville": "Candiac",
+   "region": "Rive-Sud",
+   "lat": 45.3868,
+   "lng": -73.5164,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Terrebonne",
+   "ville": "Terrebonne",
+   "region": "Rive-Nord",
+   "lat": 45.6952,
+   "lng": -73.635,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Blainville",
+   "ville": "Blainville",
+   "region": "Rive-Nord",
+   "lat": 45.6793,
+   "lng": -73.8762,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Repentigny",
+   "ville": "Repentigny",
+   "region": "Rive-Nord",
+   "lat": 45.7326,
+   "lng": -73.4528,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Pointe-Claire",
+   "ville": "Pointe-Claire",
+   "region": "Ouest-de-l'Île",
+   "lat": 45.4567,
+   "lng": -73.8067,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Dorval",
+   "ville": "Dorval",
+   "region": "Ouest-de-l'Île",
+   "lat": 45.4453,
+   "lng": -73.7511,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Kirkland",
+   "ville": "Kirkland",
+   "region": "Ouest-de-l'Île",
+   "lat": 45.4529,
+   "lng": -73.8648,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Beaconsfield",
+   "ville": "Beaconsfield",
+   "region": "Ouest-de-l'Île",
+   "lat": 45.429,
+   "lng": -73.8654,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Mont-Royal",
+   "ville": "Mont-Royal",
+   "region": "Île de Montréal",
+   "lat": 45.4915,
+   "lng": -73.6562,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Westmount",
+   "ville": "Westmount",
+   "region": "Île de Montréal",
+   "lat": 45.4857,
+   "lng": -73.5966,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Dollard-des-Ormeaux",
+   "ville": "Dollard-des-Ormeaux",
+   "region": "Ouest-de-l'Île",
+   "lat": 45.4842,
+   "lng": -73.8065,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Boisbriand",
+   "ville": "Boisbriand",
+   "region": "Rive-Nord",
+   "lat": 45.613,
+   "lng": -73.8386,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Sainte-Thérèse",
+   "ville": "Sainte-Thérèse",
+   "region": "Rive-Nord",
+   "lat": 45.6343,
+   "lng": -73.8362,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Mirabel",
+   "ville": "Mirabel",
+   "region": "Rive-Nord",
+   "lat": 45.6323,
+   "lng": -73.9838,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Châteauguay",
+   "ville": "Châteauguay",
+   "region": "Rive-Sud",
+   "lat": 45.3602,
+   "lng": -73.7494,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  },
+  {
+   "nom": "Vaudreuil-Dorion",
+   "ville": "Vaudreuil-Dorion",
+   "region": "Vaudreuil-Soulanges",
+   "lat": 45.3972,
+   "lng": -74.0255,
+   "statut": "desservi",
+   "service": null,
+   "photo": null,
+   "a_confirmer": true
+  }
+ ]
+}

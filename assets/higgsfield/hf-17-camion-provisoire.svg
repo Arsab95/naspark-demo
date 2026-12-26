@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 120" role="img" aria-label="Camion NASPARK vu du dessus">
+<rect x="6" y="18" width="6" height="16" rx="2" fill="#111"/><rect x="52" y="18" width="6" height="16" rx="2" fill="#111"/>
+<rect x="6" y="80" width="6" height="18" rx="2" fill="#111"/><rect x="52" y="80" width="6" height="18" rx="2" fill="#111"/>
+<rect x="9" y="4" width="46" height="34" rx="9" fill="#F8D000" stroke="#111" stroke-width="2"/>
+<rect x="15" y="9" width="34" height="11" rx="3" fill="#1d2a33"/><rect x="17" y="10" width="12" height="3" rx="1.5" fill="#7fd3f2" opacity=".7"/>
+<rect x="8" y="40" width="48" height="76" rx="4" fill="#1c1e21" stroke="#111" stroke-width="2"/>
+<g fill="#F8D000"><path d="M8 46l10-6h8L8 56zM8 64l24-24h8L8 72zM8 82l40-40h8L8 90zM14 116l42-42v8L22 116zM30 116l26-26v8L38 116zM46 116l10-10v8l-2 2z"/></g>
+<rect x="16" y="56" width="32" height="44" rx="3" fill="#2a2e33" stroke="#F8D000" stroke-width="1.5"/>
+<circle cx="32" cy="72" r="8" fill="#1FA3D9"/><circle cx="32" cy="72" r="3" fill="#fff"/>
+<text x="32" y="94" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="9" fill="#F8D000">NASPARK</text>
+</svg>
