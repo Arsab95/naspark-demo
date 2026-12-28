@@ -1627,18 +1627,25 @@ input,select,textarea{border-radius:14px}
 .scene.is-fini .hero,.scene.is-fini .scene__canvas{transform:none}
 /* vitrine : le mot plus haut que la machine, lisible en français comme en anglais */
 @media(min-width:861px){.vitrine__machine{margin-top:calc(var(--taille-mot,16vw) * -0.12)}}
-/* pied de page : tout est visible, sans volets */
-.pied__col h3{margin:0 0 14px}
+/* pied de page : menus déroulants ; barre du bas avec les droits et le crédit */
 .pied__bas{align-items:center;gap:8px 28px}
-.pied__bas a{color:var(--doux);text-decoration:underline;text-underline-offset:3px}
-@media(min-width:981px){.pied__col{order:1}}
-@media(max-width:560px){
- .pied__grille{grid-template-columns:1fr 1fr;gap:30px 18px;padding-bottom:0}
- .pied__col:nth-child(2){grid-column:1/-1}
- .pied__bas{flex-direction:column;align-items:flex-start;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
-}
+@media(max-width:560px){.pied__bas{flex-direction:column;align-items:flex-start;padding-bottom:calc(92px + env(safe-area-inset-bottom))}}
 .form-avis{font-size:.88rem;color:#555b61;margin:18px 0}
 .page-conf{padding-top:calc(var(--nav-h) + var(--nav-marge,0px) + 56px)}
 .page-conf .svc-texte{max-width:760px}
 .page-conf h1{font-size:clamp(2.3rem,5vw,3.6rem)}
 .page-conf h2{font-size:clamp(1.4rem,2.4vw,1.8rem);margin:1.6em 0 .4em}
+.form-avis--sombre{flex-basis:100%;margin:4px 0 0;color:var(--doux)}
+.svc-texte .form-avis{font-size:.88rem;line-height:1.5}
+.page-conf ul{padding-left:1.2em;margin:.2em 0 1em;font-size:1.1rem;line-height:1.7}
+.page-conf li{margin:.35em 0}
+/* tampon « En développement » sur la carte du système de gestion de places */
+.carte-svc--bientot{overflow:visible}
+.tampon{position:absolute;right:12px;top:-15px;z-index:3;padding:5px 9px 4px;border:2px solid var(--jaune);border-radius:5px;background:#1f2327;color:var(--jaune);font:700 .74rem/1.2 var(--titre);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;transform:rotate(-5deg);pointer-events:none}
+/* projets récents : simple fondu entre les images */
+.expo__image{clip-path:none;opacity:0;transition:none}
+.expo__image img{transform:none;transition:none}
+.expo__image.is-actif{clip-path:none;opacity:1;transition:opacity .9s ease-in-out}
+.expo__image.is-sortie{clip-path:none;opacity:1}
+.expo__image.is-actif img{transform:none}
+@media(prefers-reduced-motion:reduce){.expo__image.is-actif{transition:none}}
