@@ -1,0 +1,17 @@
+/* NASPARK : section « Ils nous ont fait confiance ». Ne dépend d'aucun autre fichier ; toutes les classes commencent par « confiance ». */
+.confiance,.confiance *{box-sizing:border-box}
+.confiance{padding-block:clamp(40px,5vw,68px);background:#16181B;font:400 16px/1.5 Inter,system-ui,sans-serif}
+.confiance h2{width:min(100% - 2*max(5vw,18px),1240px);margin:0 auto clamp(24px,3vw,36px);color:#F4F5F2;font:700 clamp(2.1rem,4.6vw,3.6rem)/.98 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:none}
+.confiance__bande{display:flex;overflow:hidden}
+.confiance__liste{display:flex;flex:none;align-items:center;gap:clamp(40px,6vw,80px);margin:0;padding:0 clamp(40px,6vw,80px) 0 0;list-style:none}
+.confiance__liste li{flex:none;margin:0;padding:0}
+.confiance__liste img{display:block;width:auto;height:auto;max-width:clamp(120px,14vw,180px);max-height:clamp(44px,5vw,60px);margin:0}
+/* Logo foncé, peu visible sur le fond du site : ajouter class="confiance__blanc" à l'image pour l'afficher en blanc */
+.confiance__blanc{filter:brightness(0) invert(1)}
+.confiance__vide{display:grid;place-items:center;width:clamp(120px,12vw,150px);height:clamp(44px,5vw,60px);border:2px dashed #565C63;border-radius:12px;color:#AEB4BB}
+/* Défilement : la largeur et la durée viennent du script, pour garder la même vitesse avec 3 ou 30 logos */
+.confiance__bande.est-anime .confiance__liste{animation:confiance-defile var(--confiance-duree) linear infinite}
+.confiance__bande.est-anime:hover .confiance__liste{animation-play-state:paused}
+@keyframes confiance-defile{to{transform:translateX(-100%)}}
+/* Sans animation (réglage de l'appareil ou sans JavaScript) : tous les logos, sur plusieurs lignes */
+.confiance__bande:not(.est-anime) .confiance__liste{flex:1;flex-wrap:wrap;justify-content:center;padding-inline:24px;row-gap:24px}

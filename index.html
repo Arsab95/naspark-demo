@@ -25,6 +25,7 @@
 <link rel="preload" as="image" href="assets/higgsfield/hf-01-intro-9x16/poster.jpg" media="(max-aspect-ratio: 1/1)">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/avis.css">
+<link rel="stylesheet" href="css/confiance.css">
 <script>document.documentElement.classList.replace('no-js','js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&sessionStorage.getItem('naspark-intro-vue')!=='1')document.documentElement.classList.add('intro-active')}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://www.naspark.ca/#entreprise", "name": "NASPARK", "description": "Entreprise spécialisée dans le nettoyage des stationnements intérieurs et extérieurs pour les entreprises, les compagnies de gestion immobilière, les copropriétés et les centres commerciaux.", "url": "https://www.naspark.ca/", "telephone": "+1-514-668-7827", "email": "Info@naspark.ca", "foundingDate": "2018", "logo": "https://www.naspark.ca/assets/img/naspark/logo2-600.png", "image": "https://www.naspark.ca/assets/higgsfield/hf-18-partage-social.jpg", "areaServed": [{"@type": "City", "name": "Montréal"}, {"@type": "City", "name": "Laval"}, {"@type": "City", "name": "Longueuil"}, {"@type": "City", "name": "Brossard"}, {"@type": "City", "name": "Dorval"}, {"@type": "City", "name": "Pointe-Claire"}, {"@type": "City", "name": "Terrebonne"}, {"@type": "City", "name": "Repentigny"}, {"@type": "City", "name": "Boucherville"}, {"@type": "City", "name": "Vaudreuil-Dorion"}], "sameAs": ["https://www.facebook.com/Naspark.ca", "https://www.instagram.com/Naspark.mtl/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Nettoyage des parkings"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Nettoyage des tuyaux au plafond"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Nettoyage des drains"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Application d'époxy"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Traçage des lignes de sol"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Peinture générale"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Affichage & signalétique"}}]}</script>
 </head><body class="page-accueil">
@@ -311,6 +312,23 @@
   </div>
 </section>
 
+<section class="confiance" aria-labelledby="confiance-titre">
+  <h2 id="confiance-titre" data-i18n="confiance.titre">Ils nous ont fait confiance</h2>
+  <div class="confiance__bande">
+    <!-- Un logo par ligne, en PNG ou SVG à fond transparent. Remplacer chaque emplacement vide par :
+         <li><img src="logos/entreprise.png" alt="Nom de l'entreprise"></li>
+         Le défilement s'adapte tout seul au nombre de logos. -->
+    <ul class="confiance__liste">
+      <li><span class="confiance__vide">Logo 1</span></li>
+      <li><span class="confiance__vide">Logo 2</span></li>
+      <li><span class="confiance__vide">Logo 3</span></li>
+      <li><span class="confiance__vide">Logo 4</span></li>
+      <li><span class="confiance__vide">Logo 5</span></li>
+      <li><span class="confiance__vide">Logo 6</span></li>
+    </ul>
+  </div>
+</section>
+
 <section class="band band--faq" id="faq" aria-labelledby="faq-titre">
   <div class="wrap faq">
     <div class="faq__tete rv rv--gauche"><p class="surtitre" data-i18n="faq.surtitre">Questions fréquentes</p><h2 id="faq-titre" data-i18n="faq.titre">Avant de demander votre devis</h2><p class="doux" data-i18n="faq.plus">Une autre question ? Écrivez-nous ou appelez le 514-668-7827.</p>
@@ -376,6 +394,7 @@
 <script src="js/i18n.js" defer></script>
 <script src="js/main.js" defer></script>
 <script src="js/avis.js" defer></script>
+<script src="js/confiance.js" defer></script>
 <script src="js/intro.js" defer></script>
 </body>
 </html>
