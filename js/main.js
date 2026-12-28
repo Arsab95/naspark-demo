@@ -70,7 +70,7 @@
   // chaque section : son titre se dévoile, un filet lumineux la parcourt, et tout bloc sans animation en reçoit une
   $$('main > section:not(.scene), .pied').forEach(sec => {
     sec.classList.add('sec-anim'); obsVu.observe(sec);
-    $$('.wrap > *', sec).forEach(el => { if (!el.classList.contains('rv') && !el.querySelector('.rv') && !el.closest('.rv')) el.classList.add('rv'), obsVu.observe(el); });
+    if (!sec.matches('.pied')) $$('.wrap > *', sec).forEach(el => { if (!el.classList.contains('rv') && !el.querySelector('.rv') && !el.closest('.rv')) el.classList.add('rv'), obsVu.observe(el); });
   });
   // titres de section : le trait jaune du surtitre se dessine
   $$('.surtitre').forEach(el => obsVu.observe(el));
@@ -329,6 +329,8 @@
   async function envoyer(form, donnees) {
     const url = form.dataset.endpoint;
     if (!url) return parCourriel(form, donnees); // pas encore de service de formulaire : la demande part par courriel
+    if (donnees.get('courriel')) donnees.set('email', donnees.get('courriel')); // champ reconnu par Formspree : « Répondre » écrit au client
+    donnees.set('_subject', form.matches('[data-inscription]') ? 'Inscription au lancement | NASPARK' : 'Demande de soumission | NASPARK');
     const r = await fetch(url, { method: 'POST', headers: { Accept: 'application/json' }, body: donnees });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return 'ok';

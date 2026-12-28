@@ -1615,3 +1615,30 @@ input,select,textarea{border-radius:14px}
  .nav__logo img{max-width:96px}
 }
 @media(max-width:360px){.nav__logo img{max-width:80px}.nav .langue button{padding-inline:8px}.nav__outils{gap:6px}}
+
+/* =====================================================================
+   RONDE DU 28 DÉCEMBRE 2026
+   ===================================================================== */
+/* intro : l'animation monte et l'image de base arrive par le bas, puis reste fixe un écran */
+.scene{--intro-long:490}
+.hero{clip-path:none;transform:translate3d(0,var(--wipe,0%),0)}
+.intro-active .hero{clip-path:none;transform:translate3d(0,100%,0)}
+.scene__canvas{transform:translate3d(0,calc(var(--wipe,100%) - 100%),0)}
+.scene.is-fini .hero,.scene.is-fini .scene__canvas{transform:none}
+/* vitrine : le mot plus haut que la machine, lisible en français comme en anglais */
+@media(min-width:861px){.vitrine__machine{margin-top:calc(var(--taille-mot,16vw) * -0.12)}}
+/* pied de page : tout est visible, sans volets */
+.pied__col h3{margin:0 0 14px}
+.pied__bas{align-items:center;gap:8px 28px}
+.pied__bas a{color:var(--doux);text-decoration:underline;text-underline-offset:3px}
+@media(min-width:981px){.pied__col{order:1}}
+@media(max-width:560px){
+ .pied__grille{grid-template-columns:1fr 1fr;gap:30px 18px;padding-bottom:0}
+ .pied__col:nth-child(2){grid-column:1/-1}
+ .pied__bas{flex-direction:column;align-items:flex-start;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+.form-avis{font-size:.88rem;color:var(--doux);margin:18px 0}
+.page-conf{padding-top:calc(var(--nav-h) + var(--nav-marge,0px) + 56px)}
+.page-conf .svc-texte{max-width:760px}
+.page-conf h1{font-size:clamp(2.3rem,5vw,3.6rem)}
+.page-conf h2{font-size:clamp(1.4rem,2.4vw,1.8rem);margin:1.6em 0 .4em}

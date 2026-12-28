@@ -3,7 +3,8 @@
    (autolaveuse, jet, traçage des lignes), et le pointeur ou le doigt projette de l'eau
    qui laisse une trace mouillée et brillante sur le sol.
      0 → 82 %   vidéo HF-01 image par image (fondu entre images voisines, inertie)
-     82 → 100 % assombrissement, le logo rejoint la barre de navigation, balayage vers le hero
+     82 → 100 % l'intro monte et l'image de base (hero) arrive par le bas, au rythme du défilement ;
+                le logo rejoint la barre. L'image de base reste ensuite fixe pendant un écran.
    Images : assets/higgsfield/hf-01-intro/ (16:9) et hf-01-intro-9x16/ (mobile), produites par outils/video-intro.sh.
    prefers-reduced-motion : aucune animation, le hero s'affiche directement. */
 (() => {
@@ -133,7 +134,7 @@
     // vignette + assombrissement final
     ctx.globalAlpha = 1;
     ctx.drawImage(vignette, 0, 0);
-    const fonce = 0.55 * lisse(seg(p, 0.82, 0.97));
+    const fonce = 0.25 * lisse(seg(p, 0.82, 1));
     if (fonce > 0) { ctx.fillStyle = `rgba(12,13,15,${fonce})`; ctx.fillRect(0, 0, cv.width, cv.height); }
   }
 
@@ -168,12 +169,12 @@
     const pv = clamp(p / VIDEO.fin);
     barre.querySelector('i').style.setProperty('--p', pv);
     indice.style.opacity = 1 - seg(p, 0, 0.05);
-    barre.style.opacity = 1 - seg(p, 0.9, 0.97);
-    passer.style.visibility = p > 0.96 ? 'hidden' : '';
-    const w = seg(p, .86, 1);
-    scene.style.setProperty('--wipe', (lisse(w) * 100) + '%');
+    barre.style.opacity = 1 - seg(p, 0.82, 0.88);
+    passer.style.visibility = p > 0.86 ? 'hidden' : '';
+    const w = seg(p, VIDEO.fin, 1);
+    scene.style.setProperty('--wipe', ((1 - w) * 100) + '%');
     scene.style.setProperty('--raclette-o', w > 0 && w < 1 ? 1 : 0);
-    hero.classList.toggle('is-visible', w > 0.3);
+    hero.classList.toggle('is-visible', w > 0.45);
     const k = lisse(seg(p, .82, .95));
     const lw = logo.offsetWidth, lh = logo.offsetHeight;
     const x0 = W < 700 ? 18 : W / 2 - lw / 2, y0 = W < 700 ? 18 : 22;
@@ -189,8 +190,11 @@
 
   /* -------- boucle 60 i/s (seulement quand l'intro est à l'écran) -------- */
   function lireDefilement() {
-    const r = scene.getBoundingClientRect(), course = scene.offsetHeight - innerHeight;
-    pCible = course > 0 ? clamp(-r.top / course) : 1;
+    // course : vidéo, puis un écran pour glisser vers l'image de base, puis un écran où elle reste fixe
+    const r = scene.getBoundingClientRect(), ecran = scene.querySelector('.scene__collant').offsetHeight;
+    const video = scene.offsetHeight - ecran * 3, y = -r.top;
+    if (video <= 0) { pCible = 1; return; }
+    pCible = y < video ? clamp(y / video) * VIDEO.fin : VIDEO.fin + (1 - VIDEO.fin) * clamp((y - video) / ecran);
   }
   function boucle(t) {
     const dt = Math.min(0.05, (t - dernier) / 1000); dernier = t;
