@@ -1,6 +1,6 @@
 /* NASPARK : section des services, la même en Résidentiel et en Commercial. Ne dépend d'aucun autre fichier ; toutes les classes commencent par « prestations ». */
 .prestations,.prestations *{box-sizing:border-box;min-width:0}
-.prestations{counter-reset:service;padding-block:clamp(48px,6vw,88px);background:#16181B;color:#C9CED3;font:400 16.5px/1.5 Inter,system-ui,sans-serif}
+.prestations{padding-block:clamp(48px,6vw,88px);background:#16181B;color:#C9CED3;font:400 16.5px/1.5 Inter,system-ui,sans-serif}
 .prestations__cadre{width:min(100% - 2*max(5vw,18px),1240px);margin-inline:auto}
 .prestations h2,.prestations h3,.prestations h4,.prestations p,.prestations ul,.prestations li{margin:0;padding:0}
 .prestations ul{list-style:none}
@@ -17,22 +17,18 @@
 .prestations__stationnement img{display:block;width:100%;max-width:100%;height:auto;border-radius:22px}
 .prestations__stationnement ul{margin-top:14px}
 .prestations__stationnement li+li{border-top:1px solid #3A3F45}
-.prestations__stationnement li>*{display:flex;align-items:center;gap:14px;min-height:54px;padding-block:8px;color:#F4F5F2;font-weight:700;line-height:1.3}
-.prestations__stationnement a svg{margin-left:auto;color:#F8D000}.prestations__stationnement a:hover{color:#F8D000}
-/* Numéros : un seul compteur pour tous les services ; ajouter ou retirer une ligne renumérote tout */
-.prestations__stationnement li,.prestations__colonnes li,.prestations__hiver h3{counter-increment:service}
-.prestations__stationnement li>*::before,.prestations__colonnes li::before,.prestations__hiver h3::before{content:counter(service,decimal-leading-zero);flex:none;color:#F8D000;font:700 1.35rem/1 "Barlow Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}
-.prestations__stationnement li>*::before{width:26px}
-.prestations__hiver h3::before{margin-right:14px;font-size:inherit}
-/* Entretien : trois listes */
+.prestations__stationnement li>*{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;padding-block:8px;color:#F4F5F2;font-weight:700;line-height:1.3}
+.prestations__stationnement a svg{color:#F8D000}.prestations__stationnement a:hover{color:#F8D000}
+/* Entretien : trois listes, chacune numérotée à partir de 1 (automatique) */
 .prestations__tete{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
 .prestations__tete p{display:flex;align-items:center;gap:10px;padding:8px 20px;border-radius:99px;background:#F8D000;color:#16181B;line-height:1.3}
 .prestations__tete strong{flex:none;font:700 1.7rem/1 "Barlow Condensed","Arial Narrow",sans-serif}
 .prestations__colonnes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,3vw,40px);margin-top:24px}
 .prestations__coches{display:grid;gap:10px;align-content:start}
-.prestations__colonnes ul{margin-top:14px}
+.prestations__colonnes ul{margin-top:14px;counter-reset:service}
 .prestations__coches li{position:relative;padding-left:28px;line-height:1.4}
-.prestations__colonnes li{padding-left:38px}.prestations__colonnes li::before{position:absolute;left:0;top:.02em}
+.prestations__colonnes li{counter-increment:service}
+.prestations__colonnes li::before{content:counter(service);position:absolute;left:0;top:.02em;color:#F8D000;font:700 1.35rem/1 "Barlow Condensed","Arial Narrow",sans-serif}
 .prestations__hiver li::before{content:"";position:absolute;left:4px;top:.2em;width:6px;height:12px;border:solid #F8D000;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
 /* Hiver */
 .prestations__hiver{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:20px clamp(24px,4vw,56px);align-items:center}
