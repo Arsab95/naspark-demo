@@ -1,0 +1,39 @@
+/* NASPARK : section « Nos meilleurs avis ». Ne dépend d'aucun autre fichier ; toutes les classes commencent par « avis ». */
+.avis{--etoile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 20'%3E%3Cpath d='M10 0l3 6.3 7 .9-5.1 4.8 1.3 6.9L10 15.6l-6.2 3.3 1.3-6.9L0 7.200l7-.9z'/%3E%3C/svg%3E");
+  padding-block:clamp(40px,5vw,68px);background:#16181B;color:#E7E9E6;font:400 16.5px/1.6 Inter,system-ui,sans-serif}
+.avis,.avis *{box-sizing:border-box;min-width:0}
+.avis__cadre{width:min(100% - 2*max(5vw,18px),1240px);margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px}
+.avis h2{margin:0;color:#F4F5F2;font:700 clamp(2.1rem,4.6vw,3.6rem)/.98 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:none}.avis__liste{grid-column:1/-1}
+.avis__liste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start;margin:0;padding:0;list-style:none}
+.avis__carte{display:flex;flex-direction:column;min-height:254px;padding:22px 24px;border-radius:24px;background:#1F2327;color:#E7E9E6}
+.avis__etoiles{width:110px;height:20px;margin-bottom:14px;background:#F8D000;
+  -webkit-mask:var(--etoile) 0 0/22px 20px repeat-x;mask:var(--etoile) 0 0/22px 20px repeat-x}
+.avis__texte{margin:0;font-size:1rem;line-height:1.55}
+.avis__texte p{margin:0 0 .6em}.avis__texte ul{margin:0;padding-left:1.1em}.avis__texte>:last-child{margin-bottom:0}
+/* Avis long : quatre lignes, le reste au clic */
+.avis__texte.est-court{max-height:6.2em;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
+.avis__suite{align-self:flex-start;min-height:44px;margin-bottom:-10px;padding:0;border:0;background:none;color:#F8D000;font:600 .95rem/1 Inter,system-ui,sans-serif;cursor:pointer}
+.avis__suite:hover{text-decoration:underline;text-underline-offset:4px}
+.avis__suite[aria-expanded=false] span+span,.avis__suite[aria-expanded=true] span:first-child{display:none}
+.avis__nom{margin:auto 0 0;padding-top:16px;font-weight:700;color:#F4F5F2}
+/* Bouton Google : les étoiles s'allument une à une au survol, et une fois à l'arrivée sur la section */
+.avis__google{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 22px 0 16px;border-radius:99px;background:#fff;color:#16181B;font:700 1.02rem/1.2 Inter,system-ui,sans-serif;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.avis__google svg{flex:none}
+.avis__note{display:flex}
+.avis__note i{width:22px;height:20px;background:#D3D6D9;-webkit-mask:var(--etoile) 0 0/22px 20px no-repeat;mask:var(--etoile) 0 0/22px 20px no-repeat;animation-delay:calc(var(--n)*.09s)!important}
+.avis__note i:nth-child(1){--n:0}.avis__note i:nth-child(2){--n:1}.avis__note i:nth-child(3){--n:2}.avis__note i:nth-child(4){--n:3}.avis__note i:nth-child(5){--n:4}
+.avis__google.est-vu i{animation:avis-allume .45s ease both}
+.avis__google:focus-visible i{animation:avis-rallume .45s ease both}
+.avis__google:active{transform:scale(.97)}
+@media(hover:hover){.avis__google:hover{transform:translateY(-3px);box-shadow:0 0 0 4px rgba(248,208,0,.95),0 16px 34px -12px rgba(248,208,0,.55)}.avis__google:hover i{animation:avis-rallume .45s ease both}}
+@keyframes avis-allume{0%{background:#D3D6D9;transform:scale(1)}50%{background:#F8B800;transform:scale(1.4) rotate(14deg)}100%{background:#F8B800;transform:none}}
+@keyframes avis-rallume{0%{background:#D3D6D9;transform:scale(1)}50%{background:#F8B800;transform:scale(1.4) rotate(14deg)}100%{background:#F8B800;transform:none}}
+@media(prefers-reduced-motion:reduce){.avis__google,.avis__google i{transition:none;animation:none!important}.avis__note i{background:#F8B800}}
+/* Téléphone et tablette : les avis glissent de côté, pour ne pas allonger la page */
+@media(max-width:860px){
+  .avis__cadre{gap:20px}
+  .avis__liste{display:flex;gap:12px;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,18px);scrollbar-width:none}
+  .avis__liste::-webkit-scrollbar{display:none}
+  .avis__carte{flex:0 0 min(84%,360px);scroll-snap-align:start}
+}
+@media(max-width:600px){.avis__cadre{grid-template-columns:minmax(0,1fr)}.avis__google{order:3;justify-content:center;gap:8px;padding-inline:12px;font-size:.94rem;white-space:nowrap}.avis__note i{width:17px;height:16px;-webkit-mask-size:17px 16px;mask-size:17px 16px}}

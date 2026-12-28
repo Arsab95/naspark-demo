@@ -24,6 +24,7 @@
 <link rel="preload" as="image" href="assets/higgsfield/hf-01-intro/poster.jpg" media="(min-aspect-ratio: 1/1)">
 <link rel="preload" as="image" href="assets/higgsfield/hf-01-intro-9x16/poster.jpg" media="(max-aspect-ratio: 1/1)">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/avis.css">
 <script>document.documentElement.classList.replace('no-js','js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&sessionStorage.getItem('naspark-intro-vue')!=='1')document.documentElement.classList.add('intro-active')}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://www.naspark.ca/#entreprise", "name": "NASPARK", "description": "Entreprise spécialisée dans le nettoyage des stationnements intérieurs et extérieurs pour les entreprises, les compagnies de gestion immobilière, les copropriétés et les centres commerciaux.", "url": "https://www.naspark.ca/", "telephone": "+1-514-668-7827", "email": "Info@naspark.ca", "foundingDate": "2018", "logo": "https://www.naspark.ca/assets/img/naspark/logo2-600.png", "image": "https://www.naspark.ca/assets/higgsfield/hf-18-partage-social.jpg", "areaServed": [{"@type": "City", "name": "Montréal"}, {"@type": "City", "name": "Laval"}, {"@type": "City", "name": "Longueuil"}, {"@type": "City", "name": "Brossard"}, {"@type": "City", "name": "Dorval"}, {"@type": "City", "name": "Pointe-Claire"}, {"@type": "City", "name": "Terrebonne"}, {"@type": "City", "name": "Repentigny"}, {"@type": "City", "name": "Boucherville"}, {"@type": "City", "name": "Vaudreuil-Dorion"}], "sameAs": ["https://www.facebook.com/Naspark.ca", "https://www.instagram.com/Naspark.mtl/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Nettoyage des parkings"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Nettoyage des tuyaux au plafond"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Nettoyage des drains"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Application d'époxy"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Traçage des lignes de sol"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Peinture générale"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Affichage & signalétique"}}]}</script>
 </head><body class="page-accueil">
@@ -273,6 +274,44 @@
   </div>
 </section>
 
+<section class="avis" id="avis" aria-labelledby="avis-titre">
+  <div class="avis__cadre">
+    <h2 id="avis-titre" data-i18n="avis.titre">Nos meilleurs avis</h2>
+    <!-- Lien donné par Moon : recherche Google qui affiche la fiche et les avis de NASPARK.
+         À remplacer par le lien d'avis direct (fiche Google > Demander des avis) dès qu'on l'a. -->
+    <a class="avis__google" href="https://www.google.com/search?q=avis+google+naspark" target="_blank" rel="noopener">
+      <svg viewBox="0 0 48 48" width="26" height="26" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg>
+      <span data-i18n="avis.google">Laissez-nous un avis</span>
+      <span class="avis__note" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </a>
+    <ul class="avis__liste">
+      <li class="avis__carte">
+        <div class="avis__etoiles" role="img" data-i18n-attr="aria-label:avis.etoiles" aria-label="5 étoiles sur 5"></div>
+        <blockquote class="avis__texte" id="avis-1" lang="fr">
+          <p>Je suis administrateur d’une tour de condos neuve, et nous avons fait affaires avec Naspark pour le nettoyage du garage intérieur et des cages d’escaliers de la copropriété.</p>
+          <p>C’était le premier nettoyage d’ampleur pour notre copropriété, et il y avait beaucoup de poussière de construction au sol.</p>
+          <p>Nous sommes très satisfaits de notre expérience avec Naspark pour :</p>
+          <ul><li>Le résultat : très propre</li><li>Le professionnalisme</li><li>La flexibilité</li><li>Équipe de nettoyage sympathique</li></ul>
+        </blockquote>
+        <button class="avis__suite" type="button" aria-expanded="false" aria-controls="avis-1" hidden><span data-i18n="avis.suite">Lire la suite</span><span data-i18n="avis.reduire">Réduire</span></button>
+        <p class="avis__nom">Remi Morel</p>
+      </li>
+      <li class="avis__carte">
+        <div class="avis__etoiles" role="img" data-i18n-attr="aria-label:avis.etoiles" aria-label="5 étoiles sur 5"></div>
+        <blockquote class="avis__texte" id="avis-2" lang="en"><p>Naspark did a wonderful job in deep cleaning our garage. They are a professional company. I would recommend them to anyone for a similar job.</p></blockquote>
+        <button class="avis__suite" type="button" aria-expanded="false" aria-controls="avis-2" hidden><span data-i18n="avis.suite">Lire la suite</span><span data-i18n="avis.reduire">Réduire</span></button>
+        <p class="avis__nom">Max Cazeau</p>
+      </li>
+      <li class="avis__carte">
+        <div class="avis__etoiles" role="img" data-i18n-attr="aria-label:avis.etoiles" aria-label="5 étoiles sur 5"></div>
+        <blockquote class="avis__texte" id="avis-3" lang="fr"><p>J’ai fait affaire avec eux pour l’entretien de ma cour au complet merci beaucoup pour l’excellent service</p></blockquote>
+        <button class="avis__suite" type="button" aria-expanded="false" aria-controls="avis-3" hidden><span data-i18n="avis.suite">Lire la suite</span><span data-i18n="avis.reduire">Réduire</span></button>
+        <p class="avis__nom">Kara Fazli</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
 <section class="band band--faq" id="faq" aria-labelledby="faq-titre">
   <div class="wrap faq">
     <div class="faq__tete rv rv--gauche"><p class="surtitre" data-i18n="faq.surtitre">Questions fréquentes</p><h2 id="faq-titre" data-i18n="faq.titre">Avant de demander votre devis</h2><p class="doux" data-i18n="faq.plus">Une autre question ? Écrivez-nous ou appelez le 514-668-7827.</p>
@@ -337,6 +376,7 @@
 <a class="appel-flottant" href="tel:+15146687827" aria-label="Appeler NASPARK au 514-668-7827"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-tel"/></svg><span data-i18n="appel.flottant">Appeler</span></a>
 <script src="js/i18n.js" defer></script>
 <script src="js/main.js" defer></script>
+<script src="js/avis.js" defer></script>
 <script src="js/intro.js" defer></script>
 </body>
 </html>

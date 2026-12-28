@@ -431,5 +431,10 @@
  "conf.34": "This site contains links to other services, such as Facebook and Instagram. Their own policies apply when you visit them.",
  "conf.35": "13. Changes",
  "conf.36": "We may update this policy to reflect changes to the site, our practices or the law. The version in force and its date are published on this page, and any significant change will be announced on the site.",
- "form.avis.lancement": "By signing up, you agree that NASPARK may use your email to notify you of the launch."
+ "form.avis.lancement": "By signing up, you agree that NASPARK may use your email to notify you of the launch.",
+ "avis.google": "Leave us a review",
+ "avis.titre": "Our best reviews",
+ "avis.etoiles": "5 out of 5 stars",
+ "avis.suite": "Read more",
+ "avis.reduire": "Show less"
 }
